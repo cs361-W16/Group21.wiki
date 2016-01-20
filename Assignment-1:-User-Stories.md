@@ -10,3 +10,15 @@ Conversation:
 
 Confirmation:
 
+**Card 3:** As a user, I would like to see what cards are in each column, so that I can decide what moves to make.
+
+Conversation:
+
+Confirmation:
+
+**Card 4:** As a user, I would like y cards to have a value, So I know make moves based on the value of the card. 
+
+Conversation:
+
+Confirmation: 
+
