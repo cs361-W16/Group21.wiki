@@ -40,9 +40,17 @@ Conversation: Determine if user has won or lost and then shuffle the cards into 
 
 Confirmation:
 
-**Card 8:** As a user, I want my cards to have a suit so that I can play the game.
+**Card 8:** As a user, I would like to delete cards from the table/stack so that I can play the game correctly.
 
-Conversation: Every card should have a suit along with a value (e.g. King(value) of Diamonds(suit): KD)
+Conversation: Remove the bottom card from the column as a result of a button click.
+
+Confirmation:
+
+**Card 9:** As a user, I would like to deal 4 cards, one onto each column, so that i can play the game correctly.
+
+Conversation: Need a draw button that when clicked places one card onto the bottom row of each stack.
+
+Confirmation:
 
 
 
