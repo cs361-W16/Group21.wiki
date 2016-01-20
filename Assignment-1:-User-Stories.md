@@ -28,3 +28,22 @@ Conversation: At any time a user should be able to press a rest button that will
 
 Confirmation:
 
+**Card 6:** As a user, I want my cards to have a suit so that I can play the game.
+
+Conversation: Every card should have a suit along with a value (e.g. King(value) of Diamonds(suit): KD)
+
+Confirmation:
+
+**Card 7:** As a user, I want the game to shuffle the deck when I lose or win so I can play again.
+
+Conversation: Determine if user has won or lost and then shuffle the cards into a new deck.
+
+Confirmation:
+
+**Card 8:** As a user, I want my cards to have a suit so that I can play the game.
+
+Conversation: Every card should have a suit along with a value (e.g. King(value) of Diamonds(suit): KD)
+
+
+
+
