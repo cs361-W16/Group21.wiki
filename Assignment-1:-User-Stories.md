@@ -88,7 +88,7 @@ Confirmation:
 
 ~~Conversation: Game win conditions, clear board, reset deck, shuffle deck.~~
 
-~~Confirmation: ~~
+~~Confirmation:~~
 
 
 ~~**Card 16:** As a user, I would like to have cards so I can see what move to make next.~~
