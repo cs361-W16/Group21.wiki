@@ -70,3 +70,29 @@ Conversation: We would need a small form with a "To" and "From" button. There wo
 
 Confirmation: 
 
+**Card 13:** As a user, I would like to have a shuffled deck so I can play a different game.
+
+Conversation: On page load, Shuffle deck. (Unique play through)
+
+Confirmation:
+
+
+**Card 14:** As a user, I want the game to display when I lose or win, so I can continue or stop playing the game.
+
+Conversation: Game logic to determine win/loss condition.  Display in HTML/CSS
+
+Confirmation:
+
+
+**Card 15:** As a user, I would like the game to reset when it was over so I can play again.
+
+Conversation: Game win conditions, clear board, reset deck, shuffle deck.
+
+Confirmation:
+
+
+**Card 16:** As a user, I would like to have cards so I can see what move to make next.
+
+Conversation: Cards should have a suite, Cards should have a value, Cards we can see available.
+
+Confirmation:
