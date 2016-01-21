@@ -8,7 +8,7 @@ Confirmation:
 
 Conversation: In the same panel that as the "How To" will have a legend telling you how to read the cards value.
 
-Confirmation:
+Confirmation: **Issue #4**
 
 **Card 3:** As a user, I would like to see what cards are in each column, so that I can decide what moves to make.
 
@@ -20,7 +20,7 @@ Confirmation:
 
 Conversation: Create a Card class that has the a char for each value in it. 
 
-Confirmation: 
+Confirmation: **Issue #4**
 
 **Card 5:** As a user, I would like to reset the game, So I can start a new game when necessary.
 
@@ -32,11 +32,11 @@ Confirmation:
 
 Conversation: Every card should have a suit along with a value (e.g. King(value) of Diamonds(suit): KD)
 
-Confirmation:
+Confirmation: **Issue #4**
 
-**Card 7:** As a user, I want the game to shuffle the deck when I lose or win so I can play again.
+**Card 7:** As a user, I want the game to shuffle the deck so that each new game is different
 
-Conversation: Determine if user has won or lost and then shuffle the cards into a new deck.
+Conversation: Shuffle the deck anytime there is a new game started
 
 Confirmation:
 
@@ -56,13 +56,13 @@ Confirmation:
 
 Conversation: There needs to be a per-existing card class. Then we would need to create a deck class.
 
-Confirmation: 
+Confirmation: **Issue #5**
 
 **Card 11:** As a user, I'd like to have a card counter, so I know how many cards I have to play.
 
 Conversation: There should be a counter that shows the remaining number of cards, i.g. "40/52." The counter should also drop by four every time the user clicks "deal."
 
-Confirmation: 
+Confirmation: **Issue #5** and/or **Issue #6**
 
 **Card 12:** As a user, I'd like to move cards from one column to another, so I can win.
 
@@ -70,11 +70,11 @@ Conversation: We would need a small form with a "To" and "From" button. There wo
 
 Confirmation: 
 
-**Card 13:** As a user, I would like to have a shuffled deck so I can play a different game.
+~~**Card 13:** As a user, I would like to have a shuffled deck so I can play a different game.~~
 
-Conversation: On page load, Shuffle deck. (Unique play through)
+~~Conversation: On page load, Shuffle deck. (Unique play through)~~
 
-Confirmation:
+~~Confirmation:~~
 
 
 **Card 14:** As a user, I want the game to display when I lose or win, so I can continue or stop playing the game.
