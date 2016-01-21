@@ -2,7 +2,7 @@
 
 Conversation: A panel on the side next to the game board will have a "How To" section that will explain the rules of the game.
 
-Confirmation:
+Confirmation: **Issue #11**
 
 **Card 2:** As a user, I would like legend to read card values, so I know what move I can make.
 
@@ -14,7 +14,7 @@ Confirmation: **Issue #4**
 
 Conversation: Make an array for each column of the game board that will hold the values of the cards. Card values should be stored as two char strings
 
-Confirmation:
+Confirmation: **Issue #6**
 
 **Card 4:** As a user, I would like the cards to have a value, So I know make moves based on the value of the card. 
 
@@ -26,7 +26,7 @@ Confirmation: **Issue #4**
 
 Conversation: At any time a user should be able to press a rest button that will clear the board, rebuild the deck and shuffle.
 
-Confirmation:
+Confirmation: **Issue #12**
 
 **Card 6:** As a user, I want my cards to have a suit so that I can play the game.
 
@@ -38,19 +38,19 @@ Confirmation: **Issue #4**
 
 Conversation: Shuffle the deck anytime there is a new game started
 
-Confirmation:
+Confirmation: **Issue #5**
 
 **Card 8:** As a user, I would like to delete cards from the table/stack so that I can play the game correctly.
 
 Conversation: Remove the bottom card from the column as a result of a button click.
 
-Confirmation:
+Confirmation: **Issue #13**
 
-**Card 9:** As a user, I would like to deal 4 cards, one onto each column, so that i can play the game correctly.
+**Card 9:** As a user, I would like to deal 4 cards, one onto each column, so that I can play the game correctly.
 
 Conversation: Need a draw button that when clicked places one card onto the bottom row of each stack.
 
-Confirmation:
+Confirmation: **Issue #14**
 
 **Card 10:**  As a user, I would like to have a deck so I can have 52 cards to play with.
 
@@ -84,15 +84,15 @@ Conversation: Game logic to determine win/loss condition.  Display in HTML/CSS
 Confirmation:
 
 
-**Card 15:** As a user, I would like the game to reset when it was over so I can play again.
+~~**Card 15:** As a user, I would like the game to reset when it was over so I can play again.~~
 
-Conversation: Game win conditions, clear board, reset deck, shuffle deck.
+~~Conversation: Game win conditions, clear board, reset deck, shuffle deck.~~
 
-Confirmation:
+~~Confirmation: ~~
 
 
-**Card 16:** As a user, I would like to have cards so I can see what move to make next.
+~~**Card 16:** As a user, I would like to have cards so I can see what move to make next.~~
 
-Conversation: Cards should have a suite, Cards should have a value, Cards we can see available.
+~~Conversation: Cards should have a suite, Cards should have a value, Cards we can see available.~~
 
-Confirmation:
+~~Confirmation:~~
