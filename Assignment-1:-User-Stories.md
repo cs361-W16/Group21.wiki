@@ -52,6 +52,21 @@ Conversation: Need a draw button that when clicked places one card onto the bott
 
 Confirmation:
 
+**Card 10:**  As a user, I would like to have a deck so I can have 52 cards to play with.
 
+Conversation: There needs to be a per-existing card class. Then we would need to create a deck class.
 
+Confirmation: 
+
+**Card 11:** As a user, I'd like to have a card counter, so I know how many cards I have to play.
+
+Conversation: There should be a counter that shows the remaining number of cards, i.g. "40/52." The counter should also drop by four every time the user clicks "deal."
+
+Confirmation: 
+
+**Card 12:** As a user, I'd like to move cards from one column to another, so I can win.
+
+Conversation: We would need a small form with a "To" and "From" button. There would also be a submit button.The cards would then need to be re displayed with the correct information.
+
+Confirmation: 
 
