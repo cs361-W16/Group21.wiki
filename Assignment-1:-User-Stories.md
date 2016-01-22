@@ -1,21 +1,42 @@
 **Card 1:** As a user, I would like a shuffled deck, so each game is different that I play.
+
 Conversation: The deck should be shuffled every time the deck is initialized.  
+
 Conformation:
+
 **Card 2:** As a user, I would like 4 cards to be to dealt, so I can make decision that will help me win the game.
+
 Conversation: The deal button would take the first four cards off the deck and place them into the respective columns.
+
 Conformation:
+
 **Card 3:** As a user, I would like a reset button, so I can start a new game.
+
 Conversation: The reset button should remove all cards form the columns and deck, the re initialize a shuffled deck.
+
 Confirmation:
+
 **Card 4:** As a user, I would like the value of cards to be show in columns, so I can make decision while playing the game.
+
 Conversation: Cards should hold the suit and value of the card to help determine that cards value. 
+
 Conformation:
+
 **Card 5:** As a user, I would like to be able to move cards form one column to another, so I can make moves that will help me win the game. 
+
 Conversation: The move button should have to and from location, then the button card of each of those columns should switch.
+
 Conformation:
-**Card 6:** As a user, I would like to be able to remove cards from a given column, so I can eliminate cards towards winning the game. 
+
+**Card 6:** As a user, I would like to be able to remove cards from a given column, so I can eliminate cards towards 
+winning the game. 
+
 Conservation: The remove button should be tied to each column, and when pressed it should remove the last (bottom) card form the column.
+
 Conformation:
+
 **Card 7:** As a user, I would if the screen did not flicker/ or reload when I presses a button, so I don’t have interruptions when I’m playing. 
+
 Conservation: Information should be passed to and from the controller to view using ajax to eliminate the screen flicker and page reload.
+
 Conformation:
