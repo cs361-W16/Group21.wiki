@@ -1,7 +1,7 @@
 **Card 1:** As a user, I would like a shuffled deck, so each game is different that I play.
 Conversation: The deck should be shuffled every time the deck is initialized.  
 Conformation:
-**Card 2:** As a user, I would like 4 cards to be to dealt, so I can make decision that will help me win the game. 
+**Card 2:** As a user, I would like 4 cards to be to dealt, so I can make decision that will help me win the game.
 Conversation: The deal button would take the first four cards off the deck and place them into the respective columns.
 Conformation:
 **Card 3:** As a user, I would like a reset button, so I can start a new game.
