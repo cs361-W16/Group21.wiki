@@ -20,7 +20,7 @@ Confirmation: I created a test that checks the top card of an initialized deck a
 
 Conversation: Cards should hold the suit and value of the card to help determine that cards value. 
 
-Confirmation:
+Confirmation: **(Nathan Healea)** I created a Card Class that holds the suit and value for a given card. This also has a function that allows a user to get suit and value concatenated as a string.
 
 **Card 5:** As a user, I would like to be able to move cards form one column to another, so I can make moves that will help me win the game. 
 
