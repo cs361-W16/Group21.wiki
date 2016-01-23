@@ -14,7 +14,7 @@ Confirmation:
 
 Conversation: The reset button should remove all cards form the columns and deck, the re initialize a shuffled deck.
 
-Confirmation: I created a test that checks the top card of an initialized deck and compares it to see if it's values match the string "AD". I then shuffled the deck and dealt a card out to a variable to compare with the top card of the unshuffled deck. 
+Confirmation: **(Connor Sedwick)** I created a test that checks the top card of an initialized deck and compares it to see if it's values match the string "AD". I then shuffled the deck and dealt a card out to a variable to compare with the top card of the unshuffled deck. 
 
 **Card 4:** As a user, I would like the value of cards to be show in columns, so I can make decision while playing the game.
 
