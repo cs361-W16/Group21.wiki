@@ -39,4 +39,11 @@ Confirmation:
 
 Conservation: Information should be passed to and from the controller to view using ajax to eliminate the screen flicker and page reload.
 
-Confirmation:
+Confirmation: **(Nathan Healea)** I have created Jquery Ajax call that talk to various controller method and sends the game state back and fourth. 
+
+
+**Card 9:**  As a user, I would like to have a deck so I can have 52 cards to play with.
+
+Conversation: A deck need to be constructed every time a new game is started. This deck should contain 52 cards with the values of {A, 2, 3, 4, 5, 6, 7, 8, 9, T, J, Q, K} and suits of {S, C, D, H}
+
+Confirmation: **(Nathan Healea)** I Created an array of of card objects. Then for each suit I add a vale you to it and place that into a card. Once a card has a suit and value it is added into the deck.
